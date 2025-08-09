@@ -18,6 +18,7 @@
 
 import ButtonGrid from "@/components/ButtonGrid";
 import Slider from "@/components/Slider";
+import SwitchView from "@/components/SwitchView";
 import { ComponentProps, useMemo, useState } from "react";
 import { BottomNavigation } from "react-native-paper";
 
@@ -31,7 +32,7 @@ export default function Index() {
     () => [
       { key: "buttonGrid", focusedIcon: "dice-5" },
       { key: "slider", focusedIcon: "ray-start-end" },
-      // { key: "switch", focusedIcon: "toggle-switch" }
+      { key: "switch", focusedIcon: "toggle-switch" },
     ],
     [],
   );
@@ -39,6 +40,7 @@ export default function Index() {
   const renderScene = BottomNavigation.SceneMap({
     buttonGrid: ButtonGrid,
     slider: Slider,
+    switch: SwitchView,
   });
 
   return (
